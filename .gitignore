@@ -1,0 +1,6 @@
+node_modules/
+screenshots/
+unsplash-urls.js
+fetch-images.cjs
+screenshot.cjs
+package-lock.json
